@@ -30,13 +30,15 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# local environment files (keep the safe template shareable)
+.env
+.env.*
+!.env.example
 
 # typescript
 *.tsbuildinfo
 
-example
+/example/
 
 # generated native folders
 /ios
